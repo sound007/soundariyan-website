@@ -1,0 +1,5 @@
+1 RewriteEngine On
+2 RewriteBase /
+3 RewriteCond %{HTTP_HOST} ^151\.243\.12\.56$
+4 RewriteRule ^(.*)$ http://saisoundariyan.xyz/$1 [L,R=301]
+
